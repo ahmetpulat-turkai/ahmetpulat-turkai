@@ -27,6 +27,9 @@
 | **Open University (OpenLearn)** | 4 | Cyber security, Breaking into Cybersecurity |
 | **Google Ads** | 2 | Search, Video |
 | **FreeAcademy.ai** | 140 | YZ, Python, SQL, web, prompt mühendisliği |
+| **Harvard (CS50x)** | 1 | CS50's Introduction to Computer Science (CS50x) |
+| **BilgeİŞ (ODTÜ, M-Game Erasmus+), İngilizce** | 8 | Object Oriented Programming, SQL Querying, Database Management, Unity Interactive Applications, Game Design Documents, Game Usability Testing, Mobile Game Dynamics, Publishing on Application Markets |
+| **BRIDGE** | 1 | Black Sea MOOC |
 | **Full Stack Open** (Helsinki Üniv.) | ✔ | [fullstackopen](https://github.com/ahmetpulat-turkai/fullstackopen) |
 
 ## 📌 Seçili projeler
