@@ -13,22 +13,33 @@
 `Yapay zekâ ajanları` · `MCP` · `Python` · `JavaScript / Node.js` · `API güvenliği` · `SQL` · `Linux` · `Ağ temelleri`
 
 ## 🎓 Sertifikalar ve tamamlanan eğitimler
+**Toplam: 479 sertifika/belge** (kurum bazında dosya sayısı, 09.12.2026)
+
 | Kurum | Adet | Öne çıkanlar |
 |---|---|---|
 | **Linux Foundation** | 19 | Secure Software Development, OWASP Top 10, XSS Exploits & Defenses, OpenSSF Scorecard, Supply Chain SBOM, EU CRA, Secure AI/ML |
 | **Cisco Networking Academy** | 15 | Python Essentials 1-2, JavaScript Essentials 1-2, Ethical Hacker, Networking Basics, Packet Tracer |
 | **Anthropic** | 7 | Claude Code in Action, Claude with the Anthropic API, Model Context Protocol, Agent Skills, AI Fluency |
 | **IBM SkillsBuild** | 10 | Cybersecurity Architecture, Generative AI, AI Literacy, Data Literacy, Project Management |
-| **freeCodeCamp** | 6 | Back End Development and APIs, Information Security, Quality Assurance, JavaScript Algorithms |
-| **Kaggle** | 4 | Python, pandas, Intro to Programming, Advanced SQL |
-| **Saylor Academy** | 4 | Data Structures, Machine Learning, Building with AI, Modern Database Systems |
+| **freeCodeCamp** | 13 | Back End Development and APIs, Information Security, Quality Assurance, JavaScript Algorithms, Machine Learning with Python, Data Analysis with Python |
+| **Kaggle** | 9 | Python, pandas, Intro to Programming, SQL ve Advanced SQL, Machine Learning, Data Cleaning, Data Visualization |
+| **Saylor Academy** | 14 | Data Structures, Machine Learning, Building with AI, Modern Database Systems |
 | **Simplilearn** | 5 | Ethical Hacking, Cyber Security, Cybercrime, Kali Linux, Prompt Engineering |
 | **Hugging Face** | 3 | MCP Course (Unit 1 & 3), smol-course |
-| **Open University (OpenLearn)** | 4 | Cyber security, Breaking into Cybersecurity |
+| **Open University (OpenLearn)** | 6 | Cyber security, Breaking into Cybersecurity, Digital skills |
 | **Google Ads** | 2 | Search, Video |
-| **FreeAcademy.ai** | 140 | YZ, Python, SQL, web, prompt mühendisliği |
+| **FreeAcademy.ai** | 172 | YZ, Python, SQL, web, prompt mühendisliği, YZ ajanları |
 | **Harvard (CS50x)** | 1 | CS50's Introduction to Computer Science (CS50x) |
-| **BilgeİŞ (ODTÜ, M-Game Erasmus+), İngilizce** | 8 | Object Oriented Programming, SQL Querying, Database Management, Unity Interactive Applications, Game Design Documents, Game Usability Testing, Mobile Game Dynamics, Publishing on Application Markets |
+| **Dremio University** | 15 | Apache Iceberg, Apache Polaris, Data Lakehouse, MCP Server, AI Agents |
+| **Dataiku Academy** | 7 | Core/Advanced Designer, Developer, ML Practitioner, MLOps, Generative AI, Agent Builder |
+| **HP LIFE** | 14 | AI for Beginners, Data Storytelling, Cybersecurity Awareness, Leadership |
+| **n8n** | 4 | Essentials, Integrations, In Practice, Quickstart |
+| **Huawei ICT Academy** | 4 | Computer Network, HCCDA Tech Essentials, Exploring the Intelligent World 2030 |
+| **Fortinet** | 3 | NSE 1, NSE 2, NSE 3 |
+| **Wolfram U** | 1 | Introduction to Stochastic Processes |
+| **BilgeİŞ (ODTÜ, M-Game Erasmus+)** | 65 | Object Oriented Programming, SQL Querying, Database Management, Unity, Game Design Documents, Game Usability Testing |
+| **Hemba** | 13 | Hemba eğitimleri |
+| **BTK Akademi ve diğer Türkiye eğitimleri** | 76 | Yapay zekâ, siber güvenlik, web, veri tabanı, Python, Docker/DevOps |
 | **BRIDGE** | 1 | Black Sea MOOC |
 | **Full Stack Open** (Helsinki Üniv.) | ✔ | [fullstackopen](https://github.com/ahmetpulat-turkai/fullstackopen) |
 
